@@ -1,0 +1,31 @@
+{
+  "name": "nodeo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index",
+    "dev": "cross-env NODE_ENV=development NODE_TLS_REJECT_UNAUTHORIZED=0 nodemon index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@adyen/api-library": "^20.0.0",
+    "ansi-regex": "^6.1.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.1",
+    "express-handlebars": "^8.0.1",
+    "minimist": "^1.2.8",
+    "morgan": "^1.10.0",
+    "node-gyp": "^10.2.0",
+    "tar": "7.4.3",
+    "undefsafe": "~2.0.5",
+    "uuidv4": "^6.2.13"
+  },
+  "devDependencies": {
+    "cross-env": "^10.1.0",
+    "nodemon": "^3.1.7"
+  }
+}
